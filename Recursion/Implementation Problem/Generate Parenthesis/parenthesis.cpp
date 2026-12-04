@@ -26,6 +26,7 @@ public:
         vector<string> ans;
 
         solve(0,0,n,"",ans);
+      //solve(0,0,n/2,"",ans);  if for n=2 (1 open and 1 close)
         return ans;
     }
 };
@@ -38,3 +39,7 @@ public:
 // Example 2:
 // Input: n = 1
 // Output: ["()"]
+
+
+
+
