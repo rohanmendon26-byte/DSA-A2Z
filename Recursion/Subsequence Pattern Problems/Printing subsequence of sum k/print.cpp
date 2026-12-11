@@ -31,3 +31,7 @@ int main(){
     vector<int>ds;
     printS(0,ds,0,sum,arr,n);
 }
+
+
+
+
